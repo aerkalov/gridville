@@ -39,6 +39,9 @@ author:
     - label: "X / Twitter"
       icon: "fab fa-fw fa-square-x-twitter"
       url: "https://x.com/aerkalov/"
+    - label: "Youtube Videos"
+      icon: "fab fa-fw fa-youtube"
+      url: "https://www.youtube.com/playlist?list=PLrT8l4ds3GE6xun92vZIGZ-Cw56Nvf5tz"
 
 footer:
   links:
@@ -48,6 +51,9 @@ footer:
     - label: "X / Twitter"
       icon: "fab fa-fw fa-square-x-twitter"
       url: "https://x.com/aerkalov/"
+    - label: "Youtube Videos"
+      icon: "fab fa-fw fa-youtube"
+      url: "https://www.youtube.com/playlist?list=PLrT8l4ds3GE6xun92vZIGZ-Cw56Nvf5tz"
 
 defaults:
   # _posts
